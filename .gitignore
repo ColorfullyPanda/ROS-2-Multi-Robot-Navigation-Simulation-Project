@@ -1,0 +1,83 @@
+# ========== 构建系统相关 ==========
+# colcon构建输出
+build/
+install/
+log/
+
+# ament构建系统
+*_build/
+*_install/
+*_logs/
+
+# ========== ROS 2特定文件 ==========
+# 编译缓存
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Python编译文件
+*.pyc
+__pycache__/
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ========== IDE和编辑器 ==========
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion
+.idea/
+*.iml
+cmake-build-*/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ========== 操作系统文件 ==========
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# ========== 开发环境 ==========
+# Python虚拟环境
+venv/
+env/
+ENV/
+
+# 开发环境变量
+.env
+.env.local
+.env.development.local
+
+# ========== 包管理 ==========
+# Python包管理
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ========== 临时文件 ==========
+*.tmp
+*.temp
+*.bak
